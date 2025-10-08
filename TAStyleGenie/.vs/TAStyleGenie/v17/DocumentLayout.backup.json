@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Elike\\Desktop\\stylegeniesv2\\TAStyleGenie\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0B5F65F4-C69F-4C0B-B139-769ABC49FBED}|StyleGenie.Api\\StyleGenie.Api.csproj|c:\\users\\elike\\desktop\\stylegeniesv2\\tastylegenie\\stylegenie.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B5F65F4-C69F-4C0B-B139-769ABC49FBED}|StyleGenie.Api\\StyleGenie.Api.csproj|solutionrelative:stylegenie.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Elike\\Desktop\\stylegeniesv2\\TAStyleGenie\\StyleGenie.Api\\Program.cs",
+              "RelativeDocumentMoniker": "StyleGenie.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\Elike\\Desktop\\stylegeniesv2\\TAStyleGenie\\StyleGenie.Api\\Program.cs",
+              "RelativeToolTip": "StyleGenie.Api\\Program.cs",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAcwJYAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T04:06:36.078Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
